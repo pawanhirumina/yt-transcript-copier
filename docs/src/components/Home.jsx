@@ -43,8 +43,8 @@ function Home() {
 
           <div className="mt-10 rounded-2xl overflow-hidden border border-neutral-800 bg-neutral-900 shadow-2xl">
             <video autoPlay loop muted playsInline preload="metadata" className="w-full">
-              <source src="/demo.mp4" type="video/mp4" />
-              <source src="/demo.webm" type="video/webm" />
+              <source src="https://res.cloudinary.com/bcdhsln3/video/upload/v1796238587/dev-dashboard/n35jkcmmy9pw1qbqxufa.mp4" type="video/mp4" />
+              <source src="https://res.cloudinary.com/bcdhsln3/video/upload/v1796238660/dev-dashboard/axhlfqxl1zaxiooq9o5a.webm" type="video/webm" />
             </video>
           </div>
 
