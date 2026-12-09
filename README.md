@@ -1,6 +1,6 @@
 # 🎥 YouTube Transcript Copier  
 **Version:** v2.4.7  
-
+![ScreenShot](https://res.cloudinary.com/bcdhsln3/image/upload/v1796839699/dev-dashboard/m442bqahrslqafix0hwo.png)
 *Copy YouTube video transcripts to your system clipboard with a single click—no account, no external service required.*
 
 <a href="https://addons.mozilla.org/en-US/firefox/addon/yt-transcript-yoinker/">
